@@ -1,0 +1,53 @@
+###  Start stop service
+`sudo service service-name [start/stop/restart/reload]`
+
+### Search file in file system
+`sudo find /home/user1/test -name photon.couch`
+
+### Search content in file system
+sudo grep -r "phrase to search" /home/user1/test
+
+Set folder/file permissions recursively
+sudo chmod -R 555 /home/user1/test
+4 - read
+2 - write
+1 - execute
+
+Set folder/file group and owner
+sudo chown -R user_name:group_name /home/user1/test
+
+Edit and apply network config (ubuntu)
+vim /etc/netplan/50-cloud-init.yaml
+netplan apply
+
+Check if port is used or not
+sudo lsof -i -P -n | grep LISTEN
+sudo netstat -tulpn | grep LISTEN
+sudo lsof -i:22 ## see a specific port such as 22 ##
+sudo nmap -sTU -O IP-address-Here
+https://www.cyberciti.biz/faq/unix-linux-check-if-port-is-in-use-command/
+
+Set folder/file group and owner
+sudo chown -R user_name:group_name /home/user1/test
+
+Tail/Head
+sudo tail -n 20 /var/log/nginx/error.log (show last 10 lines)kubect
+sudo tail -f -n 20 /var/log/nginx/error.log (monitor last 10 lines)
+sudo head -n 20 /var/log/nginx/error.log(show first 20 lines)
+sudo head -n 20 /var/log/nginx/error.log | tail -n 5 (from 15th to 20th)
+
+OS and hardware
+cat /etc/os-release (check OS version)
+free (view available RAM memory)
+free -m/g (view available RAM memory in Mb/Gb)
+lscpu (cpu info)
+cat /proc/cpuinfo (cpu info by each cpu)
+top or htop (process monitor)
+nproc --all (cpu count)
+
+
+
+Other useful commands
+whereis apt-get (find program location, e.g. apt-get)
+sudo cat /var/log/nginx/error.log (show file content)
+sudo apt-get install -y package_name
