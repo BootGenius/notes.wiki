@@ -1,4 +1,4 @@
 # Table of contents
-[Linux commands cheat sheet](wiki/Linux-commands-cheat-sheet)
+[Linux commands cheat sheet](wiki/Linux-commands-cheat-sheet)\
 [Kubernetes cheat sheet](wiki/Kubernetes-cheat-sheet)
 
