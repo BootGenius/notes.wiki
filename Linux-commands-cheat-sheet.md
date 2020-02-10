@@ -80,7 +80,11 @@ usermod -d /newhome/username username (Change the user's home directory)
 `\
 `
 usermod -d -m /newhome/username username (Change the user's home directory + Move the contents of the user's current directory)
+`\
 `
+usermod -aG docker username (Adde user to a particular secondary group)
+`
+
 
 
 ### Other useful commands
