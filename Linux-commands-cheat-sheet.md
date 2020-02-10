@@ -1,5 +1,10 @@
 ### Create tar archive
-`tar -czvf filename.tar.gz /path/to/dir`
+`
+tar -czvf filename.tar.gz /path/to/dir (create arhive of the folder)
+`\
+`
+tar -czvf filename.tar.gz --exclude='subdir1/*' --exclude='subdir2/*' /path/to/dir (create archive with excludes)
+`
 
 ### Check file/directory size 
 `du -sh /path/to/dir (show particular dir size)`\
