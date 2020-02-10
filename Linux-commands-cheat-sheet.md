@@ -2,7 +2,8 @@
 `tar -czvf filename.tar.gz /path/to/dir`
 
 ### Check directory size 
-`du -sh /path/to/dir`
+`du -sh /path/to/dir (show particular dir size)`
+`du -sh /path/to/dir/* (show all files and directories sizes in particular dir)`
 
 ###  Start stop service
 `sudo service service-name [start/stop/restart/reload]`
