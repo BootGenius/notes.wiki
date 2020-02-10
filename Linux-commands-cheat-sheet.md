@@ -1,3 +1,9 @@
+### Create tar archive
+`tar -czvf filename.tar.gz /path/to/dir`
+
+### Check directory size 
+`du -sh /path/to/dir`
+
 ###  Start stop service
 `sudo service service-name [start/stop/restart/reload]`
 
