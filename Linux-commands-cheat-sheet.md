@@ -1,18 +1,24 @@
-### Create tar archive
-`
-tar -czvf filename.tar.gz /path/to/dir (create arhive of the folder)
-`\
-`
-tar czvf filename.tar.gz /path/to/dir file2 file3 (create arhive with multiple files)
-`\
+### Copy file from one machine to another
+```
+scp username@from_host:file.txt /local/directory/ (Copy file from a remote host to local host)
+scp file.txt username@to_host:/remote/directory/ (Copy file from local host to a remote host)
+scp -r username@from_host:/remote/directory/  /local/directory/ (Copy directory from a remote host to local host)
+scp -r /local/directory/ username@to_host:/remote/directory/ (Copy directory from local host to a remote host)
+scp username@from_host:/remote/directory/file.txt username@to_host:/remote/directory/ (Copy file from remote host to remote host)
+```
 
-`
+### Create tar archive
+```
+tar -czvf filename.tar.gz /path/to/dir (create arhive of the folder)
+tar czvf filename.tar.gz /path/to/dir file2 file3 (create arhive with multiple files)
 tar -czvf filename.tar.gz --exclude='subdir1/*' --exclude='subdir2/*' /path/to/dir (create archive with excludes)
-`
+```
 
 ### Check file/directory size 
-`du -sh /path/to/dir (show particular dir size)`\
-`du -sh /path/to/dir/* (show all files and directories sizes in particular dir)`
+```
+du -sh /path/to/dir (show particular dir size)
+du -sh /path/to/dir/* (show all files and directories sizes in particular dir)
+```
 
 ###  Start stop service
 `sudo service service-name [start/stop/restart/reload]`
