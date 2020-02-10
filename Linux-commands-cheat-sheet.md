@@ -74,9 +74,19 @@ top or htop (process monitor)
 nproc --all (cpu count)
 ```
 
+### User administration
+`
+usermod -d /newhome/username username (Change the user's home directory)
+`\
+`
+usermod -d -m /newhome/username username (Change the user's home directory + Move the contents of the user's current directory)
+`
+
+
 ### Other useful commands
 ```
 whereis apt-get (find program location, e.g. apt-get)
 sudo cat /var/log/nginx/error.log (show file content)
 sudo apt-get install -y package_name (silent package installation)
+sudo cat etc/passwd (view users information: username, group, home directory etc.)
 ```
