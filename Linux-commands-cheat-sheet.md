@@ -7,11 +7,13 @@ scp -r /local/directory/ username@to_host:/remote/directory/ (Copy directory fro
 scp username@from_host:/remote/directory/file.txt username@to_host:/remote/directory/ (Copy file from remote host to remote host)
 ```
 
-### Create tar archive
+### Create and unpack tar archive
 ```
 tar -czvf filename.tar.gz /path/to/dir (create arhive of the folder)
 tar czvf filename.tar.gz /path/to/dir file2 file3 (create arhive with multiple files)
 tar -czvf filename.tar.gz --exclude='subdir1/*' --exclude='subdir2/*' /path/to/dir (create archive with excludes)
+
+tar xvzf file.tar.gz filename.tar.gz
 ```
 
 ### Check file/directory size 
