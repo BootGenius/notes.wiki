@@ -1,4 +1,5 @@
 # Table of contents
+[PowerShell commands cheat sheet](wiki/Powershell-commands-cheat-sheet)\
 [Linux commands cheat sheet](wiki/Linux-commands-cheat-sheet)\
 [Kubernetes cheat sheet](wiki/Kubernetes-cheat-sheet)\
 [Git cheat sheet](wiki/Git-cheat-sheet)\
