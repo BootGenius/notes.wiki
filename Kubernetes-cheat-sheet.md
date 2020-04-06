@@ -18,7 +18,9 @@ minikube config set disk-size 2000MB
 ```
 
 ### AWS EKS
-`kubectl patch pv pvc-3227b1e6-0d26-11ea-a697-02dcb6f72c1e -p "{\"metadata\":{\"finalizers\":null}}" (Patch hanging volumes)`
+```
+kubectl patch pvc pvc_name -p '{"metadata":{"finalizers":null}}'
+```
 
 ### Other links
 ```
