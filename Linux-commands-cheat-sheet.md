@@ -16,6 +16,12 @@ tar -czvf filename.tar.gz --exclude='subdir1/*' --exclude='subdir2/*' /path/to/d
 tar xvzf filename.tar.gz (Unpack archive. x - extract, v - verbose or list all files, z - uncompress gzip, f - file name)
 ```
 
+### Unpack zip archive
+```
+unzip filename.zip -d /path/to/dir (unpack archive to particular folder) 
+unzip filename.zip (unpack archive to current folder)
+```
+
 ### Check file/directory size 
 ```
 du -sh /path/to/dir (show particular dir size)
