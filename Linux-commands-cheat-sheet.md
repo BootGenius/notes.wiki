@@ -35,7 +35,7 @@ du -sh /path/to/dir/* (show all files and directories sizes in particular dir)
 `sudo find /home/user1/test -name photon.couch`
 
 ### Remove directories in file system older than 10 days
-`find /home/user1/test/* -type d -maxdepth 1 -ctime +10 -exec rm -rf {} \;`
+`find /home/user1/test/* -maxdepth 1 -type d -ctime +10 -exec rm -rf {} \;`
 
 ### Search content in file system
 sudo grep -r "phrase to search" /home/user1/test
