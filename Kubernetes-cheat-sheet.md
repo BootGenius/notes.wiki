@@ -1,3 +1,11 @@
+### Helmwave installation
+For OS Windows, you need to use WSL (Windows Subsystem for Linux) to run helmwave. Follow these steps:
+```shell
+wget -c https://github.com/helmwave/helmwave/releases/download/v0.42.2/helmwave_0.42.2_linux_amd64.tar.gz -O - | tar -xz
+mv helmwave /usr/local/bin/
+```
+
+
 ### Minikube proxy
 `kubectl proxy --address='0.0.0.0' --accept-hosts='^*$' (runs proxy)`
 
