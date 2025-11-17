@@ -1,5 +1,15 @@
-### Helmwave installation
-For OS Windows, you need to use WSL (Windows Subsystem for Linux) to run helmwave. Follow these steps:
+### How to install helm
+For OS Windows, you need to use WSL (Windows Subsystem for Linux) to run helm:
+
+```shell
+wget -c https://get.helm.sh/helm-v4.0.0-linux-arm64.tar.gz -O - | tar -xz
+cd linux-arm64
+mv helm /usr/local/bin/
+```
+
+### How to install helmwave
+For OS Windows, you need to use WSL (Windows Subsystem for Linux) to run helmwave:
+
 ```shell
 wget -c https://github.com/helmwave/helmwave/releases/download/v0.42.2/helmwave_0.42.2_linux_amd64.tar.gz -O - | tar -xz
 mv helmwave /usr/local/bin/
